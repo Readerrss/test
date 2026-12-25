@@ -1,5 +1,2 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="theme_color">#6366f1</color>
-    <color name="splash_bg">#0b0f19</color>
-</resources>
+<resources><color name="theme_color">#145349</color><color name="splash_bg">#0a392c</color><color name="app_bg">#f5f3ee</color><color name="ic_launcher_background">#1e1b4b</color></resources>

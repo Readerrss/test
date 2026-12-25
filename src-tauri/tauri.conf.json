@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Campus Jadugar",
+  "version": "1.0.0",
+  "identifier": "com.appforge.campusjadugar",
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Campus Jadugar",
+        "url": "https://tiuwb.campusjadugar.com/student/Dashboard",
+        "width": 1180,
+        "height": 760,
+        "minWidth": 420,
+        "minHeight": 560,
+        "resizable": true,
+        "decorations": true,
+        "center": true,
+        "alwaysOnTop": false,
+        "maximized": false,
+        "fullscreen": false,
+        "backgroundColor": "#f5f3ee"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico"
+      }
+    },
+    "publisher": "Void",
+    "shortDescription": "Personal ledger & expense tracker",
+    "copyright": "© 2026 Void. All rights reserved."
+  }
+}
